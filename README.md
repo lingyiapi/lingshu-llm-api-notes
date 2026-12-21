@@ -80,6 +80,7 @@ console.log(await resp.json());
 
 - [401 Unauthorized：先分清是 key、请求头还是地址](docs/401-unauthorized.md)
 - [429 Too Many Requests：限流与 agent 重试烧 token](docs/429-too-many-requests.md)
+- [503 Service temporarily unavailable：重试多次还失败，先换模型别换 key](docs/503-service-unavailable.md)
 - [缓存命中了为什么还按全价收](docs/cache-full-price.md)
 - [聊得好好的 AI 突然拒答：其实是三种不同的原因](docs/refusal-three-causes.md)
 - [DataInspectionFailed 是咋回事：文字没到模型就被拦了](docs/datainspectionfailed.md)
