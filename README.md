@@ -79,8 +79,11 @@ console.log(await resp.json());
 ## 报错自救
 
 - [401 Unauthorized：先分清是 key、请求头还是地址](docs/401-unauthorized.md)
+- [429 Too Many Requests：限流与 agent 重试烧 token](docs/429-too-many-requests.md)
+- [缓存命中了为什么还按全价收](docs/cache-full-price.md)
+- [聊得好好的 AI 突然拒答：其实是三种不同的原因](docs/refusal-three-causes.md)
+- [DataInspectionFailed 是咋回事：文字没到模型就被拦了](docs/datainspectionfailed.md)
 - base_url 带不带 /v1：404 怎么分（筹备中）
-- 429 与 agent 重试烧 token：账怎么算（筹备中）
 - 上下文被截断、agent 反复重读文件（筹备中）
 
 ## FAQ
